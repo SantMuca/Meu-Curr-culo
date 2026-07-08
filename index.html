@@ -21,7 +21,7 @@
         <img src="foto_samuel.png" alt="Samuel Santos Ramos" class="profile-img">
         <h1>Samuel Santos Ramos</h1>
 
-              <div class="header-contacts">
+        <div class="header-contacts">
             <a href="mailto:samuckrex@gmail.com" class="contact-link">samuckrex@gmail.com</a> | 
             <a href="tel:5511993372774" class="contact-link">(11) 99337-2774</a> | 
             <span>São Paulo - SP</span>
@@ -29,7 +29,7 @@
     </div>
 
     <div class="content-box" id="mainDisplay">
-        </div>
+    </div>
 
     <nav class="nav-menu">
         <button class="nav-btn active" onclick="updateContent('resumo')">Resumo</button>
@@ -87,9 +87,15 @@
 
             cursos: `<h3>Formação e Extensão</h3>
                      <ul>
-                         <li><b>Superior:</b> ADS - UNIP (Concluído em 2025).</li>
+                         <li class="course-item">
+                             <span><b>Superior:</b> ADS - UNIP (Concluído em 2025).</span>
+                             <a href="arquivos/diploma_unip.pdf" download class="download-btn">💾 Diploma</a>
+                         </li>
                          <li><b>Inglês:</b> King of Languages (Em andamento - Início em 13/04).</li>
-                         <li><b>SENAI:</b> Manutenção de Microcomputadores (Em andamento - Início em 22/04).</li>
+                         <li class="course-item">
+                             <span><b>SENAI:</b> Manutenção de Microcomputadores (Em andamento - Início em 22/04).</span>
+                             <a href="arquivos/certificado_senai.pdf" download class="download-btn">💾 Certificado</a>
+                         </li>
                          <li><b>Alura:</b> Imersão Dev Front-End e Mobile.</li>
                          <li><b>Fundação Bradesco:</b> Design Gráfico e Atendimento ao Público.</li>
                      </ul>`,
