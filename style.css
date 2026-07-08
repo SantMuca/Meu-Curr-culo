@@ -154,3 +154,46 @@ li { margin-bottom: 15px; border-left: 2px solid var(--purple-neon); padding-lef
 
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-thumb { background: var(--purple-neon); border-radius: 10px; }
+
+/* ESTILOS PARA OS BOTÕES DE DOWNLOAD (CURSOS) */
+.course-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.course-item span {
+    flex: 1;
+    min-width: 200px;
+}
+
+.download-btn {
+    background: rgba(160, 32, 240, 0.15);
+    border: 1px solid var(--purple-neon);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: 'Play', sans-serif;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.download-btn:hover {
+    background: var(--purple-neon);
+    box-shadow: 0 0 15px var(--purple-neon);
+    transform: translateY(-2px);
+}
+
+.download-btn:active {
+    transform: scale(0.95);
+}
